@@ -22,6 +22,7 @@ jobs:
         with:
           USERNAME: seevaroo
           THEME: github_dark
+          UTC_OFFSET: 7
 
       - name: Generate Languages with Percentage
         uses: lowlighter/metrics@latest
