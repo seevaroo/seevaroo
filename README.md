@@ -37,11 +37,11 @@ Saya sangat terbuka untuk kolaborasi, diskusi, dan belajar bersama. Jika Anda me
   <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
   <br/>
   <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" />
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
-  <br/>
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Commits per Language" />
   <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
+  <br/>
+  <img src="./profile-summary-card-output/github_dark/languages-percentage.svg" alt="Languages with Percentage" />
 </div>
+
 
 
 ## 🌐 Socials
