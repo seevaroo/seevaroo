@@ -34,12 +34,15 @@ Saya sangat terbuka untuk kolaborasi, diskusi, dan belajar bersama. Jika Anda me
 
 # 📊 GitHub Stats:
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=seevaroo&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=seevaroo&theme=dark&hide_border=false" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=seevaroo&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
+  <br/>
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
+  <br/>
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Commits per Language" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
 </div>
+
 
 ## 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/seevaroo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/seevaroo) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@seevarooo) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alvarorkpratama@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/6285772029835)
