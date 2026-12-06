@@ -1,36 +1,38 @@
-name: Generate Streak Stats
+name: Update GitHub Streak
 
 on:
   schedule:
-    - cron: "0 2 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
 
 jobs:
-  streak:
+  update-streak:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Generate streak stats SVG
+      - name: Generate Streak SVG
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=seevaroo
-          path: assets/github-streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          user: seevaroo
+          theme: transparent
+          ring: 22d3ee
+          fire: 38bdf8
+          currStreakNum: e6f7ff
+          sideNums: e6f7ff
+          currStreakLabel: e6f7ff
+          sideLabels: 94a3b8
+          dates: 64748b
+          hide_border: true
+          output: assets/github-streak.svg # Sesuaikan dengan nama & folder file SVG-mu sekarang
 
-      - name: Commit streak stats
+      - name: Commit SVG
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-streak.svg
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@https://github.com"
+          git add .
           git commit -m "Update streak stats" || exit 0
           git push
