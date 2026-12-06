@@ -40,6 +40,14 @@ Saya sangat terbuka untuk kolaborasi, diskusi, dan belajar bersama. Jika Anda me
   <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
   <br/>
   <img src="./profile-summary-card-output/github_dark/languages-percentage.svg" alt="Languages with Percentage" />
+
+  <picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seevaroo/seevaroo/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/seevaroo/seevaroo/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/seevaroo/seevaroo/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
 </div>
 
 
