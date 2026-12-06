@@ -31,15 +31,32 @@ Saya sangat terbuka untuk kolaborasi, diskusi, dan belajar bersama. Jika Anda me
 **Tools & Environment:**<br>
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 
-# 📊 GitHub Stats:
-<div align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
-  <br/>
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
-  <br/>
-  <img src="./profile-summary-card-output/github_dark/languages-percentage.svg" alt="Languages with Percentage" />
-</div>
+## 📊 GitHub Statistics
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/github-streak.svg" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./profile-summary-card-output/github_dark/languages-percentage.svg" alt="Languages with Percentage" width="60%" />
+    </td>
+  </tr>
+</table>
+
 
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seevaroo/seevaroo/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
