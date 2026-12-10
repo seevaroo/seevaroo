@@ -6,7 +6,7 @@
 Saya adalah seorang siswa kelas XII jurusan Rekayasa Perangkat Lunak (RPL) di SMKN 20 Jakarta, yang sedang menempuh perjalanan panjang di dunia teknologi. Melalui jalur ini, saya membangun fondasi logika pemrograman yang kuat, kedisiplinan, dan konsistensi yang menjadi prinsip utama saya di dunia IT. 
 Saat ini, saya fokus mendalami Full-Stack Web Development, UI/UX Design, dan Arsitektur Perangkat Lunak. Saya adalah pribadi yang haus akan ilmu dan percaya bahwa belajar adalah proses yang tak pernah berakhir. Setiap hari, saya mengasah kemampuan, memecahkan masalah, dan menulis baris demi baris kode untuk merancang aplikasi modern yang interaktif, fungsional, dan mampu memberikan pengalaman pengguna yang optimal. 
 Bagi saya, <i>coding</i> bukan sekadar barisan sintaks atau rutinitas semata, melainkan seni dalam memecahkan masalah dan cara saya berkembang untuk menciptakan solusi digital yang bermanfaat. Tujuan saya jelas: menjadi seorang Software Engineer profesional yang menguasai ekosistem teknologi modern dan mampu memberikan kontribusi nyata dalam industri. 
-Saya sangat terbuka untuk kolaborasi, diskusi, dan belajar bersama. Jika Anda memiliki visi yang sama dalam dunia teknologi, mari kita bertumbuh dan berkembang bersama.
+Saya sangat terbuka untuk kolaborasi, diskusi, dan belajar bersama. Jika Anda memiliki visi yang sama dalam dunia teknologi, mari kita bertumbuh dan berkembang bersama. lov
 </p>
 <br><br>
 
