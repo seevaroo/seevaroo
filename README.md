@@ -31,30 +31,21 @@ Saya sangat terbuka untuk kolaborasi, diskusi, dan belajar bersama. Jika Anda me
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 
 ## 📊 GitHub Statistics
+<!-- 1. Streak di tengah -->
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=seevaroo&" alt="seevaroo" />
+</p>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="./assets/github-streak.svg" alt="GitHub Streak" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="./profile-summary-card-output/github_dark/languages-percentage.svg" alt="Languages with Percentage" width="60%" />
-    </td>
-  </tr>
-</table>
+<!-- 2. Stats (kiri) dan Productive Time (kanan) di tengah -->
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="49%" />
+</p>
+
+<!-- 3. Bahasa di tengah -->
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/languages-percentage.svg" alt="Languages with Percentage" width="60%" />
+</p>
 
 
 <picture data-importer="pacman">
