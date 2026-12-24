@@ -52,3 +52,9 @@
   <a href="https://tiktok.com/@seevarooo"><img src="https://img.shields.io/badge/TikTok-161b22?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="mailto:alvarorkpratama@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+<br />
+
+<p align="center">
+  <img src="./footer.svg" alt="Footer" width="100%" />
+</p>
