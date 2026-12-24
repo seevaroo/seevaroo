@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Alvaro%20Raka%20Pratama&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20Software%20Architecture&descSize=16&descAlignY=62" alt="Alvaro Banner" width="100%" />
+  <img src="./banner.svg" alt="Alvaro Banner" width="100%" />
 </p>
 
 <p align="center">
