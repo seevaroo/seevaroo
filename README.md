@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>SMKN 20 Jakarta — XII RPL</b><br />
+  <b>Software Engineering Student</b><br />
   <i>Coding</i> bukan sekadar rutinitas nulis sintaks, tapi cara mecahin masalah jadi solusi yang beneran kepakai.<br />
   Masih panjang jalannya, dan selalu terbuka buat diskusi atau garap proyek bareng.
 </p>
